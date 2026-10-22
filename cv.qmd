@@ -11,7 +11,7 @@ toc: false
 
 ## Profile
 
-Biostatistician with 5+ years in pharmaceutical clinical development and assay statistics, covering statistical design, analysis and reporting. Expertise in Bayesian, time-to-event and longitudinal methods, with strong R, SAS and CDISC SDTM/ADaM skills. Author of R packages on CRAN for regulated analyses. Collaborative across multicultural, cross-functional teams, with a keen interest in applying AI and machine learning to clinical development.
+Biostatistician with 5+ years in pharmaceutical clinical development and assay statistics, covering statistical design, analysis and reporting. Expertise in Bayesian, time-to-event and longitudinal methods, with strong R, SAS and CDISC SDTM/ADaM skills. Author of R packages for regulated analyses. Collaborative across multicultural, cross-functional teams, with a keen interest in applying AI and machine learning to clinical development.
 
 ---
 
@@ -145,9 +145,9 @@ Biostatistician with 5+ years in pharmaceutical clinical development and assay s
 
 ## Technical Skills
 
-**Statistical methods:** Mixed models, survival analysis, Bayesian methods, high-dimensional data analysis, biomarker statistics
+**Statistical methods:** Mixed models, survival analysis, Bayesian methods, high-dimensional data analysis
 
-**Programming:** R (advanced), R Shiny, SAS (advanced), Python (intermediate), Git, SQL, CI/CD
+**Programming:** R (advanced), SAS (advanced), Python (intermediate), Git, CI/CD, SQL
 
 **Standards & frameworks:** CDISC SDTM/ADaM, 21 CFR Part 11, EU Annex 11, ICH E9(R1), GCP E6(R2)
 

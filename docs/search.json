@@ -11,7 +11,7 @@
     "href": "cv.html#profile",
     "title": "Curriculum Vitae",
     "section": "Profile",
-    "text": "Profile\nBiostatistician with 5+ years in pharmaceutical clinical development and assay statistics, covering statistical design, analysis and reporting. Expertise in Bayesian, time-to-event and longitudinal methods, with strong R, SAS and CDISC SDTM/ADaM skills. Author of R packages on CRAN for regulated analyses. Collaborative across multicultural, cross-functional teams, with a keen interest in applying AI and machine learning to clinical development."
+    "text": "Profile\nBiostatistician with 5+ years in pharmaceutical clinical development and assay statistics, covering statistical design, analysis and reporting. Expertise in Bayesian, time-to-event and longitudinal methods, with strong R, SAS and CDISC SDTM/ADaM skills. Author of R packages for regulated analyses. Collaborative across multicultural, cross-functional teams, with a keen interest in applying AI and machine learning to clinical development."
   },
   {
     "objectID": "cv.html#experience",
@@ -53,7 +53,7 @@
     "href": "cv.html#technical-skills",
     "title": "Curriculum Vitae",
     "section": "Technical Skills",
-    "text": "Technical Skills\nStatistical methods: Mixed models, survival analysis, Bayesian methods, high-dimensional data analysis, biomarker statistics\nProgramming: R (advanced), R Shiny, SAS (advanced), Python (intermediate), Git, SQL, CI/CD\nStandards & frameworks: CDISC SDTM/ADaM, 21 CFR Part 11, EU Annex 11, ICH E9(R1), GCP E6(R2)\nR ecosystem: R Shiny & package development, testthat, pkgdown, devtools, Quarto, tidyverse, haven"
+    "text": "Technical Skills\nStatistical methods: Mixed models, survival analysis, Bayesian methods, high-dimensional data analysis\nProgramming: R (advanced), SAS (advanced), Python (intermediate), Git, CI/CD, SQL\nStandards & frameworks: CDISC SDTM/ADaM, 21 CFR Part 11, EU Annex 11, ICH E9(R1), GCP E6(R2)\nR ecosystem: R Shiny & package development, testthat, pkgdown, devtools, Quarto, tidyverse, haven"
   },
   {
     "objectID": "projects.html",
