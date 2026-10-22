@@ -11,7 +11,7 @@ toc: false
 
 ## Profile
 
-Biostatistician with 5+ years in pharmaceutical clinical development, clinical assay statistics, and translational research. Experienced in longitudinal and repeated-measures models, time-to-event methods, Bayesian methods, and high-dimensional biomarker data. Strong R and SAS programmer with CDISC SDTM/ADaM expertise. Open-source enthusiast and developer of R (shiny) packages for regulated analytical workflows.
+Biostatistician with 5+ years in pharmaceutical clinical development and assay statistics, covering statistical design, analysis and reporting. Expertise in Bayesian, time-to-event and longitudinal methods, with strong R, SAS and CDISC SDTM/ADaM skills. Author of R packages on CRAN for regulated analyses. Collaborative across multicultural, cross-functional teams, with a keen interest in applying AI and machine learning to clinical development.
 
 ---
 
@@ -21,7 +21,8 @@ Biostatistician with 5+ years in pharmaceutical clinical development, clinical a
 `Oct 2025 – Present`
 
 - Designed and built R packages including Bayesian prior elicitation, reproducibility for R projects, tamper-evident audit logging, and row-level data provenance (CDISC-compliant exclusion tracking).
-- Built IQ/OQ/PQ qualification suites for the `regulog` package, covering 21 CFR Part 11 §11.10, §11.100, §11.200 and EU Annex 11 Clauses 9 and 11.
+- R packages published on CRAN (`bayprior`, `reproducr`, `regulog`, `lineager`).
+- Built IQ/OQ/PQ qualification suites for `regulog` covering 21 CFR Part 11 §11.10, §11.100, §11.200 and EU Annex 11 Clauses 9 and 11.
 
 ---
 
@@ -30,15 +31,18 @@ Biostatistician with 5+ years in pharmaceutical clinical development, clinical a
 
 *Vx Clinical Assay Statistics · Jul 2023 – Dec 2025*
 
-- Led statistical design, analysis, and interpretation of clinical assay experiments supporting vaccine immunogenicity programmes.
-- Provided statistical expertise across assay development, validation, and lifecycle management including performance characterisation for pharmacodynamic and predictive endpoints.
-- Developed and executed statistical analysis plans.
-- Championed R adoption; designed and deployed R Shiny dashboards and analysis tools to enhance reproducibility, traceability, and reporting.
+- Served as primary statistician for clinical assay experiments supporting vaccine immunogenicity programmes, independently leading study design, analysis, and interpretation.
+- Provided statistical expertise across assay development, validation, and lifecycle management, including performance characterisation for pharmacodynamic and predictive endpoints.
+- Owned and delivered statistical analysis plans; provided statistical review and feedback on analyses across the team.
+- Compiled statistical analysis reports and contributed to scientific communications supporting research objectives.
+- Championed R adoption across teams; designed and deployed R Shiny dashboards and analysis tools to enhance reproducibility, traceability, and reporting.
+- Communicated statistical results and deliverables to cross-functional teams.
 
 *Vx Preclinical & Research Statistics · May 2022 – Jul 2023*
 
-- Performed analysis of preclinical data supporting translational research questions.
-- Designed and implemented statistical analysis plans; conducted QC and compiled analysis reports.
+- Performed statistical analyses of preclinical data supporting translational research questions.
+- Designed and implemented statistical analysis plans.
+- Conducted statistical analyses per the analysis plans; implemented QC and compiled analysis reports.
 - Participated in cross-functional planning meetings on statistical methodology and experimental design.
 
 ---
@@ -46,16 +50,32 @@ Biostatistician with 5+ years in pharmaceutical clinical development, clinical a
 **Statistician – Health Data Scientist** · INSERM · Bordeaux, France
 `Jan 2020 – Mar 2021`
 
-- Wrote and maintained statistical analysis plans for high-dimensional survival data studies incorporating biomarker endpoints.
-- Implemented advanced methods: time-to-event models, penalised regression, and machine learning-based prediction models.
-- Co-authored research communications.
+- Contributed to methodological choices for statistical analysis of high-dimensional survival data incorporating biomarker endpoints.
+- Wrote and maintained statistical analysis plans and their amendments.
+- Built and evaluated prediction models for clinical survival data, including models with candidate biomarker covariates, using statistical and machine learning methods.
+- Evaluated the robustness of prognostic prediction models.
+- Implemented advanced methods: time-to-event models, penalised regression, and machine learning approaches for high-dimensional and biomarker-enriched datasets.
+- Performed statistical analyses with methodological rigour; communicated results through reports.
 
 ---
 
 **Epidemiologist** · Cameroon Society of Epidemiology (CaSE) · Yaoundé, Cameroon
 `Sep 2015 – Aug 2016`
 
-- Designed data collection tools; supervised vaccine programme epidemiological investigations and public health surveillance.
+- Designed and validated data collection tools; participated in project planning meetings and provided public health expertise.
+- Supervised vaccine programme epidemiological field investigations, data collection, and public health surveillance.
+- Participated in primary health care activities including infant immunisation and community health surveys.
+- Conducted data entry, cleaning, and analyses; compiled reports.
+
+---
+
+**Microbiologist** · Central Hospital (HCY) · Yaoundé, Cameroon
+`Nov 2013 – Jan 2015`
+
+- Collected and analysed laboratory samples.
+- Performed isolation of bacteria and other microorganisms for future studies.
+- Prepared culture media for the growth of various microorganisms.
+- Implemented lab experiments for diagnosis and treatment.
 
 ---
 
@@ -125,10 +145,10 @@ Biostatistician with 5+ years in pharmaceutical clinical development, clinical a
 
 ## Technical Skills
 
-**Statistical methods:** Mixed models, survival analysis, Bayesian methods, penalised regression, high-dimensional data analysis, biomarker statistics, time-series methods
+**Statistical methods:** Mixed models, survival analysis, Bayesian methods, high-dimensional data analysis, biomarker statistics
 
-**Programming:** R (advanced), R Shiny, SAS (advanced), Python (intermediate), Git, SQL
+**Programming:** R (advanced), R Shiny, SAS (advanced), Python (intermediate), Git, SQL, CI/CD
 
 **Standards & frameworks:** CDISC SDTM/ADaM, 21 CFR Part 11, EU Annex 11, ICH E9(R1), GCP E6(R2)
 
-**R ecosystem:** R Shiny & package development, testthat, pkgdown, devtools, Quarto, dplyr, ggplot2, haven, Rmarkdown
+**R ecosystem:** R Shiny & package development, testthat, pkgdown, devtools, Quarto, tidyverse, haven
