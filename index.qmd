@@ -8,7 +8,7 @@ toc: false
 <section class="hero-section">
   <div class="hero-inner">
     <div class="hero-text">
-      <p class="hero-eyebrow">Biostatistician · Clinical Data Scientist</p>
+      <p class="hero-eyebrow">(Bio)statistician · Clinical Data Scientist</p>
       <!--
       <h1 class="hero-name">Rigorous statistics.<br>Reproducible by design.</h1>
       -->
@@ -35,11 +35,16 @@ toc: false
     <div class="about-grid">
       <div class="about-text">
         <p>
-          Statistics for regulated environments is where I've spent most of
-          my career. My professional journey began in a hospital (microbiology)
-          lab in Yaoundé — culturing bacteria, running diagnostics — before
-          pulling me toward public health and epidemiology across Cameroon,
-          and later statistics and data science in France and Belgium.
+          Statistics for regulated environments is where I've built my
+          career, and I got there by an unusual route. I began in a hospital
+          microbiology lab in Yaoundé, Cameroon, culturing bacteria and
+          running diagnostics, then moved into public health and
+          epidemiology, and later into statistics and data science.
+        </p>
+        <p>
+          Today I work as a statistician in pharmaceutical drug development
+          and also maintain open-source R packages on CRAN for audit logging,
+          data provenance, reproducibility and Bayesian prior elicitation.
         </p>
       </div>
       <div class="about-skills">
